@@ -2,6 +2,8 @@
 __pycache__/
 *.py[codz]
 *$py.class
+*.py[cod]
+*.egg-info/
 
 # C extensions
 *.so
@@ -78,6 +80,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+.ipynb_checkpoints/
 
 # IPython
 profile_default/
@@ -153,6 +156,7 @@ activemq-data/
 .env
 .envrc
 .venv
+.venv/
 env/
 venv/
 ENV/
@@ -207,6 +211,7 @@ cython_debug/
 # .vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
+.vscode/
 
 # Ruff stuff:
 .ruff_cache/
@@ -221,3 +226,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
